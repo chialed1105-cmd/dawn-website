@@ -18,7 +18,6 @@
   --hero: #f5f0ff;
   --line: #e5dbef;
   --violet: #644786;
-  --deep: #241639;
   --gold: #f1c77f;
   --serif: Fraunces, Georgia, serif;
   --sans: 'DM Sans', system-ui, sans-serif;
@@ -60,20 +59,6 @@ figure, p, h1, h2, h3 { margin: 0; }
 .brand-mark::before, .brand-mark::after { content: ''; position: absolute; border-radius: 50%; }
 .brand-mark::before { left: 0; top: 1px; width: 24px; height: 24px; border: 2px solid currentColor; }
 .brand-mark::after { left: 20px; top: 7px; width: 17px; height: 17px; background: var(--gold); }
-.play-link {
-  display: inline-flex; align-items: center; justify-content: center; gap: 11px;
-  min-height: 52px; padding: 13px 20px; border: 1px solid transparent; border-radius: 12px;
-  color: #fff8ff; background: var(--deep); font-size: .96rem; font-weight: 680;
-  text-decoration: none; white-space: nowrap;
-  transition: background .2s ease, transform .2s ease;
-}
-.play-link:hover { background: #4c2b69; transform: translateY(-2px); }
-.play-link--light { color: var(--deep); background: #f5d599; }
-.play-link--light:hover { background: #ffe4b4; }
-.play-symbol {
-  display: inline-block; width: 16px; height: 19px; background: currentColor;
-  clip-path: polygon(0 0, 100% 50%, 0 100%); flex: 0 0 auto;
-}
 .hero-surface {
   isolation: isolate;
   overflow: clip;
@@ -119,7 +104,7 @@ h1 em { color: var(--violet); font-weight: inherit; }
 .star-three { right: 5%; bottom: 3%; color: #fff; font-size: 31px; }
 .features { padding-block: 76px 64px; scroll-margin-top: 20px; }
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 16px 45px; }
-.section-heading h2, .download h2 { font-size: clamp(2.7rem, 5vw, 4.35rem); line-height: 1.02; }
+.section-heading h2 { font-size: clamp(2.7rem, 5vw, 4.35rem); line-height: 1.02; }
 .section-heading p { max-width: 38ch; color: var(--muted); padding-bottom: 4px; }
 .feature-index { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 28px; }
 .feature-index a {
@@ -206,13 +191,6 @@ h1 em { color: var(--violet); font-weight: inherit; }
 .showcase-copy { padding: 24px 24px 28px; }
 .showcase-copy h4 { margin: 0; font: 620 clamp(1.42rem, 2vw, 1.95rem)/1.07 var(--serif); letter-spacing: -.035em; }
 .showcase-copy p { margin-top: 10px; color: var(--muted); font-size: .94rem; }
-.download { padding-block: 8px 54px; }
-.download-inner {
-  position: relative; overflow: hidden; display: grid; justify-items: center; gap: 18px;
-  text-align: center; border-radius: 29px; padding: 51px 18px; color: #fff5ff;
-  background: radial-gradient(ellipse at 88% 2%, #694285, transparent 48%), linear-gradient(157deg, #231637, #332047);
-}
-.download-inner > p { color: #e0cde8; font-size: .88rem; }
 .site-footer {
   display: flex; align-items: center; justify-content: space-between;
   gap: 16px 26px; padding-block: 24px 35px; border-top: 1px solid var(--line); flex-wrap: wrap;
